@@ -20,7 +20,7 @@ const context = {
         page: 'libs/pratt/', repository: 'https://github.com/webcpporg/pratt',
     }],
 }
-const page = `root = Page("Home", "Header-only C++20 libraries for the web: compiled to WebAssembly for the browser with Emscripten, to WASI for servers, or natively.", [hero, table])
+const page = `root = Page("Home", "Header-only C++23 libraries for the web: compiled to WebAssembly for the browser with Emscripten, to WASI for servers, or natively.", [hero, table])
 hero = Hero("Where C++ and the web meet", "C++ libraries for the web.", [docs])
 docs = Link("The libraries", "libraries/")
 table = LibraryTable()
@@ -104,7 +104,7 @@ test('two marks rendered together each clip with ids of their own, and every ref
 })
 
 test('the page source in the shell cannot close its script element', () => {
-    const tricky = 'root = Page("x", "</script><b> Header-only C++20 libraries for the web: compiled to WebAssembly for the browser with Emscripten, to WASI for servers, o", [])\n'
+    const tricky = 'root = Page("x", "</script><b> Header-only C++23 libraries for the web: compiled to WebAssembly for the browser with Emscripten, to WASI for servers, o", [])\n'
     const html = renderPage('pages/x.oui', tricky, context)
     assert.equal(html.split('</script>').length - 1, html.match(/<script/g).length)
 })

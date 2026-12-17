@@ -28,7 +28,7 @@ test("seo/queries.json holds the spec's first set of queries, each with a page o
     const first = [
         'C++ for the web', 'C++ in the browser', 'C++ WebAssembly libraries',
         'Emscripten C++ library', 'WASI C++', 'C++ wasmtime', 'WebAssembly containers C++',
-        'header-only C++20 libraries',
+        'header-only C++23 libraries',
         'C++ WebRTC', 'C++ peer to peer browser',
         'C++ state machine XState',
         'C++ Pratt parser',

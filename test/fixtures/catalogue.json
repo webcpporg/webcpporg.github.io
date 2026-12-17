@@ -4,7 +4,7 @@
             "Concurrent",
             "IO"
         ],
-        "description": "Serverless WebRTC rooms for C++20, wire compatible with Trystero.",
+        "description": "Serverless WebRTC rooms for C++23, wire compatible with Trystero.",
         "key": "trystero",
         "name": "trystero",
         "page": "libs/trystero/",

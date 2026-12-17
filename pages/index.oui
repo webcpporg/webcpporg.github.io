@@ -11,7 +11,7 @@ libraries = Link("See the libraries", "libraries/")
 start = Link("Get started", "cpp/")
 
 places = Section("The same code, wherever it runs", [placesText, targets])
-placesText = Text("Each library is header-only C++20, built and tested with b2 on every target it declares. Each target has its purpose:")
+placesText = Text("Each library is header-only C++23, built and tested with b2 on every target it declares. Each target has its purpose:")
 targets = Targets()
 
 doors = Section("Where to start", [doorList])
