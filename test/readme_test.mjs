@@ -100,7 +100,7 @@ test('the section for JavaScript developers has both paths', () => {
     }
     assert.doesNotMatch(first, /\bb2\b/, 'Path 1 needs no b2')
     // Each tool with its exact version: b2, Boost, the emsdk, node and MrDocs.
-    for (const text of ['git clone --recursive', 'b2 site-serve', 'B2 5.5.3', 'Boost 1.92.0',
+    for (const text of ['git clone --recursive', 'b2 site-serve', 'B2 5.6.2', 'Boost 1.93.0',
         'emsdk install 6.0.11', 'node 26.7.0', 'MrDocs 2026.9.29']) {
         assert.ok(whole.includes(text), `Path 2 shows ${text}`)
     }

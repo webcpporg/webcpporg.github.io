@@ -22,7 +22,9 @@ import {serve} from '../tools/serve.mjs'
 /** The answer to GET `path`. */
 function get(port, path) {
     return new Promise((resolve, reject) => {
-        request({host: '127.0.0.1', port, path}, response => {
+        // The synchronous rebuild can outlast Node's keep-alive timeout on a busy runner.
+        // Each probe must reach the server in its own rebuild step, even after a long build.
+        request({host: '127.0.0.1', port, path, agent: false}, response => {
             const chunks = []
             response.on('data', chunk => chunks.push(chunk))
             response.on('end', () => resolve({status: response.statusCode,

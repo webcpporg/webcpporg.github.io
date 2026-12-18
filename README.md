@@ -43,14 +43,14 @@ superproject's `bin/site`, at http://127.0.0.1:8765/.
 C++. It builds the site exactly as it is published: every library's page and
 the examples' C++ included. On macOS, with [Homebrew](https://brew.sh):
 
-1. Install B2 5.5.3 (Homebrew's `boost-build` 1.92.0), Boost 1.92.0, node
+1. Install B2 5.6.2 (Homebrew's `boost-build` 1.93.0), Boost 1.93.0, node
    26.7.0 and Python:
 
        brew install boost-build boost node python
 
    On Linux, install the same versions with your distribution's packages, or
-   from [b2](https://github.com/bfgroup/b2/releases/tag/5.5.3),
-   [Boost](https://www.boost.org/releases/1.92.0/) and
+   from [b2](https://github.com/bfgroup/b2/releases/tag/5.6.2),
+   [Boost](https://www.boost.org/releases/1.93.0/) and
    [node](https://nodejs.org/dist/v26.7.0/).
 2. Install Emscripten 6.0.11 from the emsdk, which compiles the examples' C++
    for the browser:
@@ -66,7 +66,7 @@ the examples' C++ included. On macOS, with [Homebrew](https://brew.sh):
 4. Tell b2 where Boost and Emscripten are, in `~/user-config.jam`:
 
        using clang ;
-       using boost : 1.92 : <include>/opt/homebrew/opt/boost/include <library>/opt/homebrew/opt/boost/lib ;
+       using boost : 1.93 : <include>/opt/homebrew/opt/boost/include <library>/opt/homebrew/opt/boost/lib ;
        using emscripten : : /Users/you/emsdk/upstream/emscripten/em++ : <nodejs>/opt/homebrew/bin/node ;
 
 5. Clone the superproject with its libraries and this site, and build and
@@ -75,6 +75,7 @@ the examples' C++ included. On macOS, with [Homebrew](https://brew.sh):
        git clone --recursive https://github.com/webcpporg/webcpp
        cd webcpp
        unset CPATH CPLUS_INCLUDE_PATH C_INCLUDE_PATH
+       bash tools/ci/actions/boost/install.sh source .local/boost-source
        b2 site-serve
 
    It prints the address, http://127.0.0.1:8765/, and serves the site there

@@ -6,10 +6,10 @@
 
 root = Page("C++ for WebAssembly: Emscripten, WASI and wasmtime", "Getting started with webcpp's C++ libraries: one program built for the browser with Emscripten, as a WASI component run by wasmtime, and natively.", [intro, start, targets, pages])
 
-intro = Text("webcpp's libraries are header-only C++20, built, tested and documented with b2, the way Boost's are. The same program builds for the browser, for a server as a WebAssembly component, and natively.")
+intro = Text("webcpp's libraries are header-only C++23, built, tested and documented with b2, the way Boost's are. The same program builds for the browser, for a server as a WebAssembly component, and natively.")
 
 start = Section("Getting started", [startText, startCode, useText, readme])
-startText = Text("Install Boost, b2 and a C++20 compiler, at the versions the README gives. Then clone the superproject with its libraries, and run every library's tests:")
+startText = Text("Install Boost, b2 and a C++23 compiler, at the versions the README gives. Then clone the superproject with its libraries, and run every library's tests:")
 startCode = Code("bash", "git clone --recursive https://github.com/webcpporg/webcpp\ncd webcpp\nb2 test")
 useText = Text("A b2 project uses a library through `/webcpp/<name>//<name>`. CMake or a plain compiler uses the headers that `b2 install --prefix=<dir>` copies to `<dir>/include/webcpp/`.")
 readme = Link("The README: prerequisites and configuration", "https://github.com/webcpporg/webcpp/blob/main/README.md")

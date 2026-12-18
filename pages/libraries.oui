@@ -4,7 +4,7 @@
 // accompanying file LICENSE_1_0.txt or copy at
 // https://www.boost.org/LICENSE_1_0.txt)
 
-root = Page("Header-only C++20 libraries for WebAssembly", "Every webcpp library, as Boost lists its own: a Pratt parser, XState state machines, WebRTC rooms; each built for Emscripten, WASI or natively.", [intro, table, bring])
+root = Page("Header-only C++23 libraries for WebAssembly", "Every webcpp library, as Boost lists its own: a Pratt parser, XState state machines, WebRTC rooms; each built for Emscripten, WASI or natively.", [intro, table, bring])
 
 intro = Text("Every library of webcpp, as Boost lists its own. Each name leads to the library's page: its guide, its guarantees, its API reference and how it is tested. A port names the original it follows, at the exact version it is proven against.")
 table = LibraryTable()
